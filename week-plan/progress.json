@@ -87,6 +87,38 @@
           ],
           "weightBasis": "perDumbbellPlatesOnly",
           "implementCount": 2
+        },
+        {
+          "exerciseId": "seated-cable-row",
+          "name": "Тяга горизонтального блока",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 32,
+              "reps": 12
+            },
+            {
+              "weight": 32,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "dumbbell-fly",
+          "name": "Разведение гантелей (вес одной гантели, без грифа)",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 5,
+              "reps": 12
+            },
+            {
+              "weight": 5,
+              "reps": 12
+            }
+          ],
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2
         }
       ]
     }
