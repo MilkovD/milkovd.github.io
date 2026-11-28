@@ -119,6 +119,19 @@
           ],
           "weightBasis": "perDumbbellPlatesOnly",
           "implementCount": 2
+        },
+        {
+          "exerciseId": "plank",
+          "name": "Планка",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 60
+            },
+            {
+              "durationSeconds": 60
+            }
+          ]
         }
       ]
     }
