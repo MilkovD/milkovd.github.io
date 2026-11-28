@@ -34,6 +34,27 @@
             }
           ],
           "notes": "Вес блинов суммарно, без веса платформы (предположение)"
+        },
+        {
+          "exerciseId": "dumbbell-bench-press",
+          "name": "Жим гантелей лёжа (вес одной гантели, без грифа)",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 5,
+              "reps": 10
+            },
+            {
+              "weight": 7.5,
+              "reps": 10
+            },
+            {
+              "weight": 10,
+              "reps": 12
+            }
+          ],
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2
         }
       ]
     }
