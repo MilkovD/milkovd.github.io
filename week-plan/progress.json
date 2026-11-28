@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "periods": [
+    {
+      "id": "return-2026",
+      "name": "Возвращение к тренировкам",
+      "startDate": "2026-11-28"
+    }
+  ],
+  "workouts": [
+    {
+      "date": "2026-11-28",
+      "periodId": "return-2026",
+      "exercises": [
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 10,
+          "speedKmh": 6
+        }
+      ]
+    }
+  ],
+  "measurements": []
+}
