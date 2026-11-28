@@ -146,8 +146,41 @@
           "type": "cardio",
           "durationMinutes": 4,
           "speedKmh": 9
+        },
+        {
+          "exerciseId": "dumbbell-curl",
+          "name": "Сгибание рук с гантелями (вес одной гантели, без грифа)",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 5,
+              "reps": 12
+            },
+            {
+              "weight": 5,
+              "reps": 12
+            }
+          ],
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2
+        },
+        {
+          "exerciseId": "triceps-pushdown",
+          "name": "Разгибание рук на верхнем блоке",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 24,
+              "reps": 12
+            },
+            {
+              "weight": 24,
+              "reps": 12
+            }
+          ]
         }
-      ]
+      ],
+      "completed": true
     }
   ],
   "measurements": []
