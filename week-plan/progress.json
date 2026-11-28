@@ -55,6 +55,21 @@
           ],
           "weightBasis": "perDumbbellPlatesOnly",
           "implementCount": 2
+        },
+        {
+          "exerciseId": "lat-pulldown",
+          "name": "Тяга верхнего блока",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 32,
+              "reps": 10
+            },
+            {
+              "weight": 32,
+              "reps": 10
+            }
+          ]
         }
       ]
     }
