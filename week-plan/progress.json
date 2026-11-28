@@ -132,6 +132,20 @@
               "durationSeconds": 60
             }
           ]
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 6,
+          "speedKmh": 6
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 4,
+          "speedKmh": 9
         }
       ]
     }
