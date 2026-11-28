@@ -70,6 +70,23 @@
               "reps": 10
             }
           ]
+        },
+        {
+          "exerciseId": "dumbbell-romanian-deadlift",
+          "name": "Румынская тяга с гантелями (вес одной гантели, без грифа)",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 5,
+              "reps": 10
+            },
+            {
+              "weight": 5,
+              "reps": 10
+            }
+          ],
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2
         }
       ]
     }
