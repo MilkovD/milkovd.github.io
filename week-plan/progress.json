@@ -183,5 +183,10 @@
       "completed": true
     }
   ],
-  "measurements": []
+  "measurements": [
+    {
+      "date": "2026-11-29",
+      "weight": 83.7
+    }
+  ]
 }
