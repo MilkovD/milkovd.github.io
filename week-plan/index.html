@@ -310,6 +310,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);
         li.appendChild(el('span', 'slot__time', fmt(slot.time)));
 
         var body = el('div', 'slot__body');
+        if (type === 'train') body.setAttribute('data-exercise-plan','');
         if (type === 'walk') {
           body.innerHTML = '<span class="walk"><span class="walk__mark">' +
             fmt(slot.mark || '10 мин') + '</span> ' + fmt(slot.text) + '</span>';
@@ -410,5 +411,5 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);
     });
 })();
 </script>
-</body>
+<link rel="stylesheet" href="exercises.css"><script src="exercises.js" defer></script></body>
 </html>
