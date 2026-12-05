@@ -225,6 +225,98 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "exerciseId": "lat-pulldown",
+          "name": "Тяга верхнего блока",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 32,
+              "reps": 12
+            },
+            {
+              "weight": 36,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "dumbbell-romanian-deadlift",
+          "name": "Румынская тяга с гантелями (вес одной гантели, без грифа)",
+          "type": "strength",
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2,
+          "sets": [
+            {
+              "weight": 5,
+              "reps": 10
+            },
+            {
+              "weight": 5,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseId": "seated-cable-row",
+          "name": "Тяга горизонтального блока",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 36,
+              "reps": 12
+            },
+            {
+              "weight": 36,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "step-up",
+          "name": "Зашагивания на платформу (на каждую ногу)",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 15
+            },
+            {
+              "weight": 0,
+              "reps": 15
+            }
+          ],
+          "notes": "Без дополнительного веса; повторения на каждую ногу."
+        },
+        {
+          "exerciseId": "wall-sit",
+          "name": "Стульчик у стены",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 30
+            },
+            {
+              "durationSeconds": 30
+            },
+            {
+              "durationSeconds": 30
+            }
+          ]
+        },
+        {
+          "exerciseId": "plank",
+          "name": "Планка",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 60
+            },
+            {
+              "durationSeconds": 60
+            }
+          ]
         }
       ],
       "completed": false
