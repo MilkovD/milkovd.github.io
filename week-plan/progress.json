@@ -245,7 +245,8 @@
           "name": "Беговая дорожка",
           "prescription": "10 мин"
         }
-      ]
+      ],
+      "status": "missed"
     },
     {
       "date": "2026-12-03",
@@ -302,67 +303,68 @@
           "name": "Велотренажёр",
           "prescription": "10 мин"
         }
-      ]
+      ],
+      "status": "missed"
     },
     {
       "date": "2026-12-05",
-      "name": "C — выносливость",
-      "text": "Адаптация: при необходимости 2 подхода вместо 3; запас 3–4 повторения. Новые упражнения — без веса или с лёгким весом.",
+      "name": "C — повторная адаптация",
+      "text": "После пропуска двух тренировок: всё тело с акцентом на ноги, баланс и кор. 55–65 минут, запас 3–4 повторения, отдых 60–90 сек (до 120 сек после жима ногами и румынской тяги). Не увеличивать веса; если тяжело, снизить на 10–20%. Новые упражнения без дополнительного веса. Следующую неделю начинать с адаптационных весов, повышать только при хорошем восстановлении.",
       "exercises": [
         {
           "exerciseId": "treadmill",
           "name": "Беговая дорожка",
-          "prescription": "10 мин"
+          "prescription": "8–10 мин · 5,5–6 км/ч"
         },
         {
           "exerciseId": "linear-leg-press",
           "name": "Жим ногами",
-          "prescription": "3 × 15 · до 50 кг блинов"
+          "prescription": "2 × 12 · до 50 кг блинов"
         },
         {
           "exerciseId": "dumbbell-bench-press",
           "name": "Жим гантелей лёжа",
-          "prescription": "3 × 12 · 7,5 кг блинов на гантель"
+          "prescription": "2 × 10–12 · 7,5 кг блинов на гантель"
         },
         {
           "exerciseId": "lat-pulldown",
           "name": "Тяга верхнего блока",
-          "prescription": "3 × 12 · 32 кг"
+          "prescription": "2 × 10–12 · 32 кг"
         },
         {
           "exerciseId": "dumbbell-romanian-deadlift",
           "name": "Румынская тяга с гантелями",
-          "prescription": "2 × 12 · 5 кг блинов на гантель"
+          "prescription": "2 × 10 · 5 кг блинов на гантель"
+        },
+        {
+          "exerciseId": "seated-cable-row",
+          "name": "Тяга горизонтального блока",
+          "prescription": "2 × 12 · 32 кг"
         },
         {
           "exerciseId": "step-up",
           "name": "Зашагивания на платформу",
-          "prescription": "2 × 12 на ногу"
-        },
-        {
-          "exerciseId": "dumbbell-curl",
-          "name": "Сгибание рук с гантелями",
-          "prescription": "2 × 12 · 5 кг блинов на гантель"
-        },
-        {
-          "exerciseId": "triceps-pushdown",
-          "name": "Разгибание рук на верхнем блоке",
-          "prescription": "2 × 12 · 24 кг"
-        },
-        {
-          "exerciseId": "side-plank",
-          "name": "Боковая планка",
-          "prescription": "2 × 30 сек на сторону"
+          "prescription": "2 × 8 на ногу · без веса"
         },
         {
           "exerciseId": "wall-sit",
           "name": "Стульчик у стены",
-          "prescription": "3 × 45 сек"
+          "prescription": "2 × 30 сек"
+        },
+        {
+          "exerciseId": "side-plank",
+          "name": "Боковая планка",
+          "prescription": "2 × 20–30 сек на сторону"
+        },
+        {
+          "exerciseId": "single-leg-balance",
+          "name": "Баланс на одной ноге",
+          "prescription": "2 × 30 сек на ногу"
         },
         {
           "exerciseId": "stationary-bike",
           "name": "Велотренажёр",
-          "prescription": "10–15 мин (или дорожка)"
+          "prescription": "5 мин легко (или дорожка)"
         }
       ]
     },
