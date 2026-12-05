@@ -181,6 +181,53 @@
         }
       ],
       "completed": true
+    },
+    {
+      "date": "2026-12-05",
+      "periodId": "return-2026",
+      "exercises": [
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 10,
+          "speedKmh": 6
+        },
+        {
+          "exerciseId": "linear-leg-press",
+          "name": "Linear Leg Press",
+          "type": "strength",
+          "notes": "Вес блинов суммарно, без веса платформы (предположение)",
+          "sets": [
+            {
+              "weight": 50,
+              "reps": 12
+            },
+            {
+              "weight": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "dumbbell-bench-press",
+          "name": "Жим гантелей лёжа (вес одной гантели, без грифа)",
+          "type": "strength",
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2,
+          "sets": [
+            {
+              "weight": 10,
+              "reps": 12
+            },
+            {
+              "weight": 10,
+              "reps": 12
+            }
+          ]
+        }
+      ],
+      "completed": false
     }
   ],
   "measurements": [
