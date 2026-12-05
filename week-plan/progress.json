@@ -317,9 +317,54 @@
               "durationSeconds": 60
             }
           ]
+        },
+        {
+          "exerciseId": "single-leg-balance",
+          "name": "Баланс на одной ноге (на каждую ногу)",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 30
+            },
+            {
+              "durationSeconds": 30
+            },
+            {
+              "durationSeconds": 30
+            }
+          ],
+          "notes": "По 30 секунд на каждую ногу; число подходов и время записаны по последней рекомендации."
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 5,
+          "speedKmh": 6
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 2,
+          "speedKmh": 9
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 3,
+          "speedKmh": 6
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 1,
+          "speedKmh": 9
         }
       ],
-      "completed": false
+      "completed": true
     }
   ],
   "measurements": [
