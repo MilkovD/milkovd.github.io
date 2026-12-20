@@ -365,6 +365,72 @@
         }
       ],
       "completed": true
+    },
+    {
+      "date": "2026-12-10",
+      "periodId": "return-2026",
+      "exercises": [
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка",
+          "type": "cardio",
+          "durationMinutes": 12,
+          "speedKmh": 6
+        },
+        {
+          "exerciseId": "goblet-squat",
+          "name": "Приседания с гантелью перед собой",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 8,
+              "reps": 12
+            },
+            {
+              "weight": 8,
+              "reps": 12
+            },
+            {
+              "weight": 8,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "reverse-lunge",
+          "name": "Выпады назад (на каждую ногу)",
+          "type": "strength",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseId": "seated-dumbbell-press",
+          "name": "Жим гантелей сидя (вес одной гантели)",
+          "type": "strength",
+          "implementCount": 2,
+          "sets": [
+            {
+              "weight": 7.5,
+              "reps": 12
+            },
+            {
+              "weight": 7.5,
+              "reps": 12
+            },
+            {
+              "weight": 7.5,
+              "reps": 12
+            }
+          ]
+        }
+      ],
+      "completed": true
     }
   ],
   "measurements": [
