@@ -431,6 +431,208 @@
         }
       ],
       "completed": true
+    },
+    {
+      "date": "2026-12-20",
+      "periodId": "return-2026",
+      "exercises": [
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка (наклон 0–1%)",
+          "type": "cardio",
+          "durationMinutes": 3,
+          "speedKmh": 5
+        },
+        {
+          "exerciseId": "treadmill",
+          "name": "Беговая дорожка (наклон 0–1%)",
+          "type": "cardio",
+          "durationMinutes": 7,
+          "speedKmh": 6
+        },
+        {
+          "exerciseId": "dumbbell-bench-press",
+          "name": "Жим гантелей лёжа",
+          "type": "strength",
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2,
+          "sets": [
+            {
+              "weight": 10,
+              "reps": 10
+            },
+            {
+              "weight": 10,
+              "reps": 10
+            },
+            {
+              "weight": 10,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseId": "lat-pulldown",
+          "name": "Тяга верхнего блока",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 32,
+              "reps": 12
+            },
+            {
+              "weight": 32,
+              "reps": 12
+            },
+            {
+              "weight": 32,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "seated-cable-row",
+          "name": "Тяга горизонтального блока",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 32,
+              "reps": 12
+            },
+            {
+              "weight": 32,
+              "reps": 12
+            },
+            {
+              "weight": 32,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "seated-dumbbell-press",
+          "name": "Жим гантелей сидя",
+          "type": "strength",
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2,
+          "sets": [
+            {
+              "weight": 7.5,
+              "reps": 10
+            },
+            {
+              "weight": 7.5,
+              "reps": 10
+            },
+            {
+              "weight": 7.5,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseId": "dumbbell-curl",
+          "name": "Сгибание рук с гантелями",
+          "type": "strength",
+          "weightBasis": "perDumbbellPlatesOnly",
+          "implementCount": 2,
+          "sets": [
+            {
+              "weight": 5,
+              "reps": 12
+            },
+            {
+              "weight": 5,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "squat",
+          "name": "Приседания без веса",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 10
+            },
+            {
+              "weight": 0,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseId": "glute-bridge",
+          "name": "Ягодичный мостик",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 12
+            },
+            {
+              "weight": 0,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "exerciseId": "wall-sit",
+          "name": "Стульчик у стены",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 20
+            },
+            {
+              "durationSeconds": 20
+            }
+          ]
+        },
+        {
+          "exerciseId": "single-leg-balance",
+          "name": "Баланс на одной ноге (на каждую ногу)",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 30
+            },
+            {
+              "durationSeconds": 30
+            }
+          ]
+        },
+        {
+          "exerciseId": "plank",
+          "name": "Планка",
+          "type": "timed",
+          "sets": [
+            {
+              "durationSeconds": 60
+            },
+            {
+              "durationSeconds": 60
+            }
+          ]
+        },
+        {
+          "exerciseId": "snowboard-weight-shift",
+          "name": "Перенос веса в стойке сноубордиста (на каждую сторону)",
+          "type": "strength",
+          "sets": [
+            {
+              "weight": 0,
+              "reps": 10
+            },
+            {
+              "weight": 0,
+              "reps": 10
+            }
+          ]
+        }
+      ],
+      "completed": true
     }
   ],
   "measurements": [
